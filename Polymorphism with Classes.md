@@ -26,7 +26,37 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+class Beans:
+    def type(self):
+        print("Vegetable")
 
+    def color(self):
+        print("Green")
+
+
+class Mango:
+    def type(self):
+        print("Fruit")
+
+    def color(self):
+        print("Yellow")
+
+
+# Generic function
+def func(obj):
+    obj.type()
+    obj.color()
+
+
+# Creating objects
+b = Beans()
+m = Mango()
+
+# Using polymorphism
+func(b)
+func(m)
 ## Output
+<img width="584" height="350" alt="WhatsApp Image 2026-12-22 at 2 25 20 PM" src="https://github.com/user-attachments/assets/7828c48a-d551-4410-a515-b7c5b06efdd6" />
 
 ## Result
+Thus, the program successfully demonstrates polymorphism, where a single function works with different object types based on their methods.
